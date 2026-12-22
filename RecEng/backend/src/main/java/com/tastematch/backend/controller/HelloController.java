@@ -10,7 +10,7 @@ public class HelloController{
     @GetMapping("/api/hello")
     public HelloResponse hello(){
         return new HelloResponse(
-            "TasteMathc backend is working",
+            "TasteMatch backend is working",
             "OK"
         );
     }

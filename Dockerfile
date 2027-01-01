@@ -1,9 +1,9 @@
 # ---- build stage ----
 FROM maven:3.9-eclipse-temurin-25 AS build
 WORKDIR /app
-COPY pom.xml .
+COPY backend/pom.xml .
 RUN mvn -B dependency:go-offline
-COPY src ./src
+COPY backend/src ./src
 RUN mvn -B clean package -DskipTests
 
 # ---- run stage ----
